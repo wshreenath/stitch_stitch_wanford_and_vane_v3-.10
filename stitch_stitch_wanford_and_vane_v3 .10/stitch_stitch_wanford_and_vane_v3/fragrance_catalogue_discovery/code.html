@@ -1,0 +1,555 @@
+<!DOCTYPE html><html class="light" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'outline-variant': '#c2c8c2', 'primary-fixed-dim': '#b0cdbd', 'on-secondary-container': '#785a1a', 'on-primary-container': '#769283', 'error': '#ba1a1a', 'surface-container': '#f0eee8', 'on-tertiary': '#ffffff', 'surface-container-high': '#ebe8e2', 'outline': '#727974', 'secondary-fixed': '#ffdea5', 'parchment-sand': '#F3EDE2', 'on-secondary': '#ffffff', 'on-surface': '#1c1c18', 'inverse-primary': '#b0cdbd', 'background': '#fcf9f3', 'surface': '#fcf9f3', 'primary-fixed': '#cce9d8', 'error-container': '#ffdad6', 'tertiary-fixed-dim': '#ffb598', 'on-primary': '#ffffff', 'on-tertiary-fixed': '#370e00', 'surface-container-highest': '#e5e2dc', 'on-surface-variant': '#424844', 'damask-rose': '#873D48', 'on-tertiary-container': '#d27148', 'inverse-surface': '#31312d', 'secondary-fixed-dim': '#e9c176', 'on-tertiary-fixed-variant': '#7b2f0a', 'primary-container': '#0f291e', 'secondary': '#775a19', 'on-secondary-fixed-variant': '#5d4201', 'tertiary-fixed': '#ffdbce', 'charcoal-flacon': '#161815', 'on-primary-fixed': '#062016', 'surface-variant': '#e5e2dc', 'antique-gold-bright': '#DFBE7B', 'on-error-container': '#93000a', 'inverse-on-surface': '#f3f0ea', 'surface-dim': '#dcdad4', 'surface-container-low': '#f6f3ed', 'on-primary-fixed-variant': '#324c3f', 'on-secondary-fixed': '#261900', 'surface-bright': '#fcf9f3', 'primary': '#00130a', 'secondary-container': '#fed488', 'surface-container-lowest': '#ffffff', 'tertiary': '#220600', 'on-background': '#1c1c18', 'tertiary-container': '#451400', 'surface-tint': '#4a6457', 'on-error': '#ffffff' }, borderRadius: { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, spacing: { 'space-xs': '0.25rem', 'space-sm': '0.5rem', 'gutter': '1.5rem', 'space-lg': '1.75rem', 'gutter-mobile': '1rem', 'space-md': '1rem', 'space-xl': '3rem', 'margin': '3rem', 'margin-mobile': '1.25rem' }, fontFamily: { 'body-md': ['Plus Jakarta Sans'], 'label-sm': ['Montserrat'], 'display': ['EB Garamond'], 'title-lg': ['EB Garamond'], 'headline-lg': ['EB Garamond'], 'body-lg': ['Plus Jakarta Sans'], 'title-md': ['Plus Jakarta Sans'], 'headline-sm': ['EB Garamond'], 'display-mobile': ['EB Garamond'], 'label-lg': ['Montserrat'], 'label-md': ['Montserrat'], 'body-sm': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['EB Garamond'], 'headline-md': ['EB Garamond'] }, fontSize: { 'body-md': ['0.9375rem', { lineHeight: '1.5rem', fontWeight: '400' }], 'label-sm': ['0.625rem', { lineHeight: '0.75rem', letterSpacing: '0.1em', fontWeight: '600' }], 'display': ['3.5rem', { lineHeight: '4rem', letterSpacing: '-0.01em', fontWeight: '500' }], 'title-lg': ['1.25rem', { lineHeight: '1.75rem', fontWeight: '600' }], 'headline-lg': ['2.5rem', { lineHeight: '3rem', fontWeight: '400' }], 'body-lg': ['1.125rem', { lineHeight: '1.75rem', fontWeight: '400' }], 'title-md': ['1rem', { lineHeight: '1.5rem', fontWeight: '600' }], 'headline-sm': ['1.5rem', { lineHeight: '2rem', fontWeight: '500' }], 'display-mobile': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.01em', fontWeight: '500' }], 'label-lg': ['0.75rem', { lineHeight: '1rem', letterSpacing: '0.15em', fontWeight: '600' }], 'label-md': ['0.6875rem', { lineHeight: '0.875rem', letterSpacing: '0.12em', fontWeight: '500' }], 'body-sm': ['0.8125rem', { lineHeight: '1.25rem', fontWeight: '400' }], 'headline-lg-mobile': ['1.75rem', { lineHeight: '2.25rem', fontWeight: '400' }], 'headline-md': ['2rem', { lineHeight: '2.5rem', fontWeight: '400' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(22,24,21,0.04)] pt-safe"><div class="bg-primary-container text-antique-gold-bright px-3 py-1 flex items-center justify-between overflow-x-auto text-[0.625rem] tracking-wider uppercase font-label-sm font-semibold"><div class="flex items-center gap-1.5 whitespace-nowrap"><span>MUMBAI • NEW DELHI • BENGALURU • DUBAI</span><span class="opacity-40">|</span><span>Free Express Delivery</span></div><button class="flex items-center gap-1 shrink-0 font-label-sm text-[0.625rem] text-antique-gold-bright/90 pl-2"><span>🇮🇳 INR (₹)</span><span class="material-symbols-outlined text-[12px]">expand_more</span></button></div><div class="h-16 px-gutter-mobile flex items-center justify-between gap-2"><div class="flex items-center gap-2"><img alt="WANFORD &amp; VANE Royal Crest Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg8X0pfNKHxoeCgau3Dbh0O_F5AkhQmpE2YOOdNpj27rd-3DHAlubbG-7XJynWVCVfg_zYrV_pL9Nf0SxDa3Xc8dGQEBa2HLuTB39jbCEXfhYlOvJVNfweoHBx4IFLvjrgMzlkx-hl1Y_Dd76DepUwwYA-omPChXEq04ZFUWiHzCgUQT7sR-19gRKQTIcq89TnY3VvML8r05RhLhvIBSgPEize-uPLO7eda9Abnl70"><div class="flex flex-col"><span class="font-title-lg text-title-lg text-primary tracking-tight leading-none">WANFORD &amp; VANE</span><span class="font-label-sm text-[0.55rem] tracking-[0.2em] text-secondary uppercase">London &amp; Kannauj</span></div></div><div class="flex items-center gap-1"><button aria-label="Search Notes" class="w-11 h-11 flex items-center justify-center text-primary-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl">search</span></button><button aria-label="Wishlist" class="w-11 h-11 flex items-center justify-center text-primary-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl text-secondary">favorite</span></button><button aria-label="Velvet Sac" class="w-11 h-11 flex items-center justify-center relative text-primary-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl">shopping_bag</span><span class="absolute top-1.5 right-1.5 bg-primary-container text-antique-gold-bright text-[0.55rem] font-label-sm font-semibold rounded-full px-1 py-0.5 leading-none">0</span></button><div class="pl-1 flex items-center gap-1.5"><button aria-label="Patron Access / Sign In" class="hidden sm:flex items-center gap-1 px-2 py-1 rounded bg-surface-container-low text-primary border border-antique-gold-bright/40 font-label-sm text-[0.6rem] tracking-wider uppercase hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-xs text-secondary">lock_open</span><span>Patron Access</span></button><a href="#login-account" aria-label="Patron Account / Register" class="relative flex items-center shrink-0"><img alt="Patron Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-antique-gold-bright/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz4YQ7Ken4inXmF229irNkTadN774y77p982qLUQhAofhitwA1gBT5aGxriRmQsgVcc0HZe9GTPXFYf1QBQTfesRc9yh-FO_oFPm58Y0sgNz2X1Kxgx7QqnGXFnM0fW05jndsZ4weDyLYQExYR5Xq4i4ZvXDlHNpR4yr3dSxcSdS1flXu8_hyejciewiQDgUjgeq16QaKLvTnfC76Rc39MgudwbCIEiSYGhDoaeUTm"><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-antique-gold-bright rounded-full border border-surface flex items-center justify-center"><span class="material-symbols-outlined text-[7px] text-primary font-bold">key</span></span></a></div></div></div></header><main class="flex flex-col relative w-full pt-24 bg-surface pb-28"><div class="flex flex-col w-full text-on-surface">
+<!-- Editorial Brand Prelude / Compass Filter Bar -->
+<section class="px-gutter-mobile py-space-sm flex flex-col gap-space-sm">
+<!-- Context Label -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-sm">filter_vintage</span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Olfactory Archive 1895</span>
+</div>
+<span class="font-label-sm text-[0.625rem] text-on-surface-variant/70 tracking-wider">18 EXTRAITS DISPONIBLES</span>
+</div>
+<!-- Search Bar -->
+<div class="relative w-full shadow-sm rounded-lg overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-secondary">
+<span class="material-symbols-outlined text-lg">search</span>
+</div>
+<input class="w-full pl-10 pr-10 py-3 bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none" placeholder="Search distillations, rare harvests, or attar accords..." type="search">
+<button aria-label="Apothecary Note Glossary" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-base">tune</span>
+</button>
+</div>
+<!-- Filter Pills Carousel -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-gutter-mobile px-gutter-mobile" style="scrollbar-width: none;"><button class="shrink-0 px-3.5 py-1.5 rounded-full bg-primary-container text-antique-gold-bright font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm">All Distillations (18)</button><a href="#tier-discovery" class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm hover:bg-surface-container transition-colors flex items-center gap-1"><span>Discovery Extraits (₹3.2k–₹8.5k)</span></a><a href="#tier-signature" class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm hover:bg-surface-container transition-colors flex items-center gap-1"><span>Signature Reserve (₹11.5k–₹16.5k)</span></a><a href="#tier-sovereign" class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm hover:bg-surface-container transition-colors flex items-center gap-1"><span>Grand Cru Sovereign (₹18.5k–₹38k)</span></a><button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm hover:bg-surface-container transition-colors">Kannauj Deg Stills</button><button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-[0.65rem] tracking-wider uppercase shadow-sm hover:bg-surface-container transition-colors">Vintage Casks</button></div>
+</section>
+<!-- Interactive Olfactory Matrix Selector -->
+<section class="px-gutter-mobile mt-space-xs mb-space-md">
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Scent Family Accord</span>
+<span class="font-label-sm text-[0.6rem] text-on-surface-variant uppercase">Interactive Compass</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-left shadow-sm flex items-start gap-2 hover:bg-parchment-sand transition-all">
+<span class="material-symbols-outlined text-secondary text-base mt-0.5">local_fire_department</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[0.8125rem] text-primary leading-tight">Oriental Woody</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant">Aged Oud &amp; Amber</span>
+</div>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-left shadow-sm flex items-start gap-2 hover:bg-parchment-sand transition-all">
+<span class="material-symbols-outlined text-damask-rose text-base mt-0.5">spa</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[0.8125rem] text-primary leading-tight">Regal Floral</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant">Ruh Gulab &amp; Sambac</span>
+</div>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-left shadow-sm flex items-start gap-2 hover:bg-parchment-sand transition-all">
+<span class="material-symbols-outlined text-surface-tint text-base mt-0.5">water_drop</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[0.8125rem] text-primary leading-tight">Aquatic Petrichor</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant">Gangetic Clay &amp; Rain</span>
+</div>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-left shadow-sm flex items-start gap-2 hover:bg-parchment-sand transition-all">
+<span class="material-symbols-outlined text-secondary text-base mt-0.5">wb_sunny</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[0.8125rem] text-primary leading-tight">Sunlit Spices</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant">Kashmiri Saffron</span>
+</div>
+</button>
+</div>
+</div>
+</section>
+<!-- Product Catalogue Showcase -->
+<section class="px-gutter-mobile flex flex-col gap-space-lg"><!-- TIER 1: LUXURY GRAND CRU & SOVEREIGN TIER (₹18,500 – ₹38,000) -->
+<div id="tier-sovereign" class="flex flex-col gap-space-md pt-2">
+  <div class="flex items-center justify-between border-b border-surface-container-high pb-2">
+    <div class="flex flex-col">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary text-base">crown</span>
+        <span class="font-label-sm text-[0.65rem] tracking-widest uppercase text-secondary font-semibold">Grand Cru &amp; Sovereign Tier</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-primary">Imperial Extraits &amp; Ancient Vintages</h3>
+    </div>
+    <span class="font-label-sm text-[0.65rem] bg-antique-gold-bright/15 text-secondary px-2.5 py-1 rounded font-semibold tracking-wider uppercase">₹18,500 – ₹38,000</span>
+  </div>
+
+  <!-- Card: Dehn Al Oud Kalakassi 1982 (New Sovereign Addition) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col border border-antique-gold-bright/30">
+    <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+      <img alt="Dehn Al Oud Kalakassi 1982 Sovereign Extrait Flacon" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCpP_IKmkyauLV9vx8i1PsuF_fM0LjmTGkTCfToOvPSfQ-dff67o_s5gfFKIwQfH2Hz53orxPa-Th9denq57dONin035pYlmwpEn-QJTMWmM6t1oPV29vaiBTTrVV59GC5BilvwtY9RGZnIKOX7UDPnfErIbxhg-io71PSLK8uLxaWeYo8z4Z98XSQFsB4IlTYPG6JpeuuKFZVuDOI0ooPVtFNcO__PZL0SsFOk137feg">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Sovereign Cask • Vintage 1982
+      </div>
+      <button aria-label="Favorite Formulation" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary-container flex items-center justify-center shadow-sm active:scale-90 transition-transform">
+        <span class="material-symbols-outlined text-lg">bookmark_border</span>
+      </button>
+      <div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded flex items-center justify-between text-[0.65rem] font-label-sm text-primary">
+        <span class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-xs">verified_user</span>
+          <span>Single Tree Wild Agarwood</span>
+        </span>
+        <span class="tracking-widest uppercase text-on-surface-variant">42-Year Maceration</span>
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <div class="flex items-center justify-between">
+          <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Prestige Royal Attar</span>
+          <div class="flex items-center gap-1 text-secondary">
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="font-label-sm text-[0.7rem] font-bold text-on-surface">5.0</span>
+          </div>
+        </div>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Dehn Al Oud Kalakassi 1982</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Aged wild Assam agarwood heartwood distilled with golden fossilized amber resin, dark honeycomb, and rare Indian civet accord.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Wild Kalakassi Oud</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Amber Resin</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-secondary font-label-sm text-[0.625rem] tracking-wider uppercase">Dark Honeycomb</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹36,000</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">50ml Heavy Gilt Flacon</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button class="px-3 py-2 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container font-label-sm text-[0.65rem] tracking-wider uppercase active:scale-95 transition-all">Vial (₹1,450)</button>
+          <button class="px-4 py-2 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-sm">shopping_bag</span>
+            <span>Acquire</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: The Oud Malaki & Ruh Gulab (Preserved & updated with IMAGE_25) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+      <img alt="Wanford &amp; Vane Royal Oud &amp; Saffron Flacon" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCpP_IKmkyauLV9vx8i1PsuF_fM0LjmTGkTCfToOvPSfQ-dff67o_s5gfFKIwQfH2Hz53orxPa-Th9denq57dONin035pYlmwpEn-QJTMWmM6t1oPV29vaiBTTrVV59GC5BilvwtY9RGZnIKOX7UDPnfErIbxhg-io71PSLK8uLxaWeYo8z4Z98XSQFsB4IlTYPG6JpeuuKFZVuDOI0ooPVtFNcO__PZL0SsFOk137feg">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Grand Cru Extrait • 32% Conc.
+      </div>
+      <button aria-label="Favorite Formulation" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary-container flex items-center justify-center shadow-sm active:scale-90 transition-transform">
+        <span class="material-symbols-outlined text-lg">bookmark_border</span>
+      </button>
+      <div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded flex items-center justify-between text-[0.65rem] font-label-sm text-primary">
+        <span class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-xs">history_toggle_off</span>
+          <span>20+ Hours Longevity</span>
+        </span>
+        <span class="tracking-widest uppercase text-on-surface-variant">Tropical Humidity Proof</span>
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <div class="flex items-center justify-between">
+          <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Royal Woody Oriental &amp; Attar</span>
+          <div class="flex items-center gap-1 text-secondary">
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="font-label-sm text-[0.7rem] font-bold text-on-surface">4.9</span>
+          </div>
+        </div>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">The Oud Malaki &amp; Ruh Gulab</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          A majestic distillation of wild Assam agarwood macerated with century-old Kannauj damask rose, enriched by royal saffron stigma.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Mysore Santal</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Assam Oud 1982</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-damask-rose font-label-sm text-[0.625rem] tracking-wider uppercase">Damask Rose 1895</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹18,500</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">100ml Heavy Crystal Flacon</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button class="px-3 py-2 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container font-label-sm text-[0.65rem] tracking-wider uppercase active:scale-95 transition-all">Vial (₹650)</button>
+          <button class="px-4 py-2 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-sm">shopping_bag</span>
+            <span>Acquire</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: Royal Ambergris Oceanique (New Grand Cru Addition) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[16/10] bg-surface-container-high overflow-hidden">
+      <img alt="Royal Ambergris Oceanique Flacon" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDic6Bd_8Q6VsuyLORp7LKeQbhXz3zrPZdKGT54BMSnhHdcj3_Ta18Xeur_GfDMUmMUEisXJsXyvkMZwMBsncBLdTLJIQuwWRjkhTx1TZhZseIXZUXp3Cx043v2pWACFPew0fBbn9GVAGEvDqL555X-JPlBE7bz7krtHnCtc4xJ7f3lfGZZGjEXc29hdlTvXOcsn4ijFkQFVX0aUF0_1-A82WJIGW4_re6ZNFPraQf5">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Marine Ambergris • Cask Aged
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Saline Oceanic &amp; Wood</span>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Royal Ambergris Oceanique</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Sun-bleached Goan grey ambergris tincture suspended in Mysore sandalwood resin and aged Himalayan cedar oil with brine mist accents.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Goan Ambergris</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Mysore Sandalwood</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Himalayan Cedar</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹24,500</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">100ml Heavy Flacon</span>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire Flacon</span>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<!-- TIER 2: MEDIUM / SIGNATURE RESERVE (₹11,500 – ₹16,500) -->
+<div id="tier-signature" class="flex flex-col gap-space-md pt-4">
+  <div class="flex items-center justify-between border-b border-surface-container-high pb-2">
+    <div class="flex flex-col">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary text-base">diamond</span>
+        <span class="font-label-sm text-[0.65rem] tracking-widest uppercase text-secondary font-semibold">Signature Reserve Tier</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-primary">Iconic Harvests &amp; Classic Formulations</h3>
+    </div>
+    <span class="font-label-sm text-[0.65rem] bg-antique-gold-bright/15 text-secondary px-2.5 py-1 rounded font-semibold tracking-wider uppercase">₹11,500 – ₹16,500</span>
+  </div>
+
+  <!-- Card: Jasmine Tea & Sambac Elixir (Preserved with IMAGE_24) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+      <img alt="Wanford &amp; Vane Jasmine Tea &amp; Sambac Elixir Flacon with Emerald Ribbon" class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDoJT_rIHjL1TOb8iEVS7aXH3pCbyxclg65ykoOfyOZF6gBN7LH5a4bU3D92KA8uaz9AFMN8Hrc3HQtBxPNLToJUuBbVDjglZaG4ttn60fT7FPEcROjDqMdqgoGk5KeaA8K2dKv2Gl4XAcEcYZ3o067-nN8Ljm3eu0TuLwYK5ZeurAO50hAc-5ND2-Wb6UY0AY0QP10wM7I3jNihFrSLL08C4NN4wev3UwEef4CmriFSg">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Spring Harvest • Lot No. 41
+      </div>
+      <button aria-label="Favorite Formulation" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-primary-container flex items-center justify-center shadow-sm active:scale-90 transition-transform">
+        <span class="material-symbols-outlined text-lg">bookmark_border</span>
+      </button>
+      <div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded flex items-center justify-between text-[0.65rem] font-label-sm text-primary">
+        <span class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-xs">local_florist</span>
+          <span>Nocturnal Hand-Picked Blooms</span>
+        </span>
+        <span class="tracking-widest uppercase text-on-surface-variant">Kannauj Deg Still</span>
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <div class="flex items-center justify-between">
+          <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Nocturnal White Floral &amp; Tea</span>
+          <div class="flex items-center gap-1 text-secondary">
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="font-label-sm text-[0.7rem] font-bold text-on-surface">4.8</span>
+          </div>
+        </div>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Jasmine Tea &amp; Sambac Elixir</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Moonlit Madurai sambac jasmine steep-infused in highland Darjeeling white tea buds, crowned with crushed green Malabar cardamom.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Madurai Sambac</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">First Flush Darjeeling</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-secondary font-label-sm text-[0.625rem] tracking-wider uppercase">Cardamom Pods</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹15,800</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">100ml Heavy Crystal Flacon</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button class="px-3 py-2 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container font-label-sm text-[0.65rem] tracking-wider uppercase active:scale-95 transition-all">Vial (₹550)</button>
+          <button class="px-4 py-2 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-sm">shopping_bag</span>
+            <span>Acquire</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: Santal Imperiale de Mysore (Preserved) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[16/10] bg-surface-container-high overflow-hidden">
+      <img class="w-full h-full object-cover object-center" data-alt="A vintage carved sandalwood trunk adorned with antique British colonial brass vials" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCinVZ-9dNNBwdBW5FR_yzYncFsWioZHM3ia3IN5cmCf4LoWhf8ooH4W0fg8SDsNVbuC8PiRj-JUTlz3j4miJUZLDDorE8otLmJtUkw-L0UWttO_2w5pwaNPbU2KfEktnMi3Tqn_kMl5xAszbTIEm1Jooxnjgw9FKc9e3-nQ2XIsWWs4ccsV7wKLI-TQdcOei8Q_xzMqS3bs7xX_HQAtjGJlnDCj8-2Ml4mH3h1Xq7Q">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Reserve Cask • Aged 18 Years
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Imperial Woody Oriental</span>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Santal Imperiale de Mysore</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Authentic Santalum album harvested under heritage forestry decree. Velvety, milky cedar undertones seasoned with Coorg cardamom and Florentine orris.
+        </p>
+      </div>
+      <div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between text-on-surface-variant font-label-sm text-[0.65rem]">
+        <span class="flex items-center gap-1.5 text-secondary">
+          <span class="material-symbols-outlined text-sm">schedule</span>
+          <span>16+ Hours Sillage</span>
+        </span>
+        <span class="text-on-surface font-semibold">Resilient 35°C–42°C Tropical Climes</span>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Coorg Cardamom</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Grasse Orris</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Mysore Sandalwood</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹16,200</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">100ml EDP Flacon</span>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire Flacon</span>
+        </button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: Mitti Attar & Petrichor 1895 (Preserved with IMAGE_34) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+      <img class="w-full h-full object-cover object-center" alt="Mitti Attar &amp; Petrichor Wanford &amp; Vane flacon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz1qTok3pBKtAslEiBL1dicrkGCOx-8h3UdehgkqoVr6CHrkFRjZGw8HfgPmrQMMyVz2QXP5vT2S8ZG7U7EWABB5vvz538sp0mkZpES5y2RaZJYIaatvc-8UJAQ9a37nY4_lI4_lUBu84qMeHLiFqGG7QyiVjjrStQV2UwPz_816-OyWYpyT0xCbWQOFLB8j-qOgLjIRuZr7Wl0hRHq-_TsL8gnhil9cD8gbPRs4CI">
+      <div class="absolute top-3 left-3 bg-secondary/90 backdrop-blur-md text-on-secondary px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Hydro-Distilled Sacred Clay
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Terrestrial Earth &amp; Rain</span>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Mitti Attar &amp; Petrichor 1895</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          The revered scent of first monsoon rain on parched earth. Distilled inside Kannauj copper cauldrons into pure Mysore sandalwood receiver flasks.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Baked Gangetic Clay</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Sun-Dried Vetiver</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Golden Frankincense</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹12,400</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">50ml Pure Oil / Extrait</span>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire Flacon</span>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<!-- TIER 3: BASE TIER / DISCOVERY EXTRAITS (₹3,200 – ₹8,500) -->
+<div id="tier-discovery" class="flex flex-col gap-space-md pt-4">
+  <div class="flex items-center justify-between border-b border-surface-container-high pb-2">
+    <div class="flex flex-col">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary text-base">spa</span>
+        <span class="font-label-sm text-[0.65rem] tracking-widest uppercase text-secondary font-semibold">Discovery Extraits Tier</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-primary">Accessible Attars &amp; Botanicals</h3>
+    </div>
+    <span class="font-label-sm text-[0.65rem] bg-antique-gold-bright/15 text-secondary px-2.5 py-1 rounded font-semibold tracking-wider uppercase">₹3,200 – ₹8,500</span>
+  </div>
+
+  <!-- Card: Coorg Peaberry & Spiced Neroli (New Discovery Addition) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[16/10] bg-surface-container-high overflow-hidden">
+      <img alt="Coorg Peaberry &amp; Spiced Neroli Flacon" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFQM__3oPf5_tvHA92pmoiOn8GdC4mz7lvMJKeh1GJ2LK6t9aW8T3a16qoWMZJGhzhf8V7IqEq2_rdn1iuEp-7OMgd5BbDCjPFvRD99dpRdNawdfxbCI7CCDwWeJZP3Fh1ftDG872hA02XfYjJnM8pofAhSqfIjhssyIDknX98KK-ze0lxKW4CfCEKxoH0FhU-DiUyEkEp5RjOYTfwWhFxHyHfEnIUk-1Y2GoI1PiJ">
+      <div class="absolute top-3 left-3 bg-primary-container/95 backdrop-blur-md text-antique-gold-bright px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Estate Harvest • Karnataka
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Sunlit Floral &amp; Roasted Bean</span>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Coorg Peaberry &amp; Spiced Neroli</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Bitter orange blossom nectar infused with shade-grown Coorg peaberry coffee absolu, cracked pink pepper, and cardamom flower.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Coorg Peaberry</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Bitter Orange Blossom</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Pink Pepper</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹8,500</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">50ml Eau de Parfum</span>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire Flacon</span>
+        </button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: Ruh Khus 1895 (Vetiver Root Oil with IMAGE_34) -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="relative w-full aspect-[16/10] bg-surface-container-high overflow-hidden">
+      <img alt="Ruh Khus 1895 Wild Vetiver Extrait" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz1qTok3pBKtAslEiBL1dicrkGCOx-8h3UdehgkqoVr6CHrkFRjZGw8HfgPmrQMMyVz2QXP5vT2S8ZG7U7EWABB5vvz538sp0mkZpES5y2RaZJYIaatvc-8UJAQ9a37nY4_lI4_lUBu84qMeHLiFqGG7QyiVjjrStQV2UwPz_816-OyWYpyT0xCbWQOFLB8j-qOgLjIRuZr7Wl0hRHq-_TsL8gnhil9cD8gbPRs4CI">
+      <div class="absolute top-3 left-3 bg-secondary/90 backdrop-blur-md text-on-secondary px-2.5 py-1 rounded font-label-sm text-[0.6rem] tracking-widest uppercase shadow-sm">
+        Wild Riverbed Harvest
+      </div>
+    </div>
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex flex-col gap-0.5">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Verdant Earth &amp; Root</span>
+        <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Ruh Khus 1895</h2>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">
+          Vibrant emerald oil copper-distilled from roots of wild north Indian vetiver grass along the Yamuna riverbanks.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-1.5 py-1">
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Wild Green Vetiver</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Copper Distillate</span>
+        <span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider uppercase">Cooling Sillage</span>
+      </div>
+      <div class="pt-2 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹6,800</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">30ml Pure Attar Extrait</span>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire Flacon</span>
+        </button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card: Gangetic Mitti Pure Attar -->
+  <article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+    <div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+      <div class="flex items-center justify-between">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">Pure Attar Miniature</span>
+        <span class="font-label-sm text-[0.65rem] bg-surface-container px-2 py-0.5 rounded font-semibold">12ml Flaconette</span>
+      </div>
+      <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">Gangetic Mitti Pure Attar</h2>
+      <p class="font-body-sm text-body-sm text-on-surface-variant">
+        Pure unadulterated baked alluvial earth distilled directly into aged sandalwood oil. Concentrated non-alcoholic attar drop elixir.
+      </p>
+      <div class="pt-1 flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary font-serif">₹4,200</span>
+          <span class="font-label-sm text-[0.6rem] text-on-surface-variant tracking-wider uppercase">Traditional Crystal Dropper</span>
+        </div>
+        <button class="px-4 py-2 rounded-lg bg-primary-container text-antique-gold-bright hover:bg-primary font-label-sm text-[0.65rem] tracking-widest uppercase shadow-sm active:scale-95 transition-all flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm">shopping_bag</span>
+          <span>Acquire</span>
+        </button>
+      </div>
+    </div>
+  </article>
+</div></section>
+<!-- Discovery Sensory Consultation Banner (Silk Discovery Box) -->
+<section class="px-gutter-mobile mt-space-xl">
+<div class="bg-primary-container text-on-primary rounded-xl p-space-md shadow-lg relative overflow-hidden flex flex-col gap-space-sm">
+<!-- Decorative Imperial Motif Backdrop -->
+<div class="absolute -right-8 -bottom-8 w-40 h-40 rounded-full bg-antique-gold-bright/10 pointer-events-none blur-2xl"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-antique-gold-bright text-xl">temp_preferences_custom</span>
+<span class="font-label-sm text-label-sm text-antique-gold-bright tracking-widest uppercase">The Olfactory Chamber</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-antique-gold-bright leading-tight">
+          Unsure which distillation harmonizes with your skin chemistry?
+        </h3>
+<p class="font-body-sm text-body-sm text-on-primary-fixed-variant/90 leading-relaxed">
+          Order <strong class="text-on-primary font-semibold">The Discovery Wardrobe</strong> — 5 bespoke 5ml miniature flacons encased in handcrafted mulberry silk, accompanied by blotter journals.
+        </p>
+</div>
+<!-- Price Offset Incentive Callout -->
+<div class="bg-surface-container-lowest/10 backdrop-blur-sm rounded-lg p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-[0.65rem] text-antique-gold-bright uppercase tracking-wider">Discovery Set</span>
+<span class="font-title-lg text-title-lg text-on-primary font-serif">₹3,200</span>
+</div>
+<span class="font-label-sm text-[0.65rem] text-antique-gold-bright/90 bg-antique-gold-bright/15 px-2.5 py-1 rounded text-right max-w-[140px]">
+          100% credited toward your full flacon
+        </span>
+</div>
+<button class="w-full py-3 rounded-lg bg-antique-gold-bright text-primary-container font-label-sm text-label-sm tracking-widest uppercase font-bold shadow-md hover:brightness-105 active:scale-[0.99] transition-all text-center">
+        Reserve Silk Discovery Wardrobe
+      </button>
+</div>
+</section>
+<!-- Asian Luxury Dispatch & Heritage Authenticity Seals -->
+<section class="px-gutter-mobile mt-space-lg mb-space-sm">
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-lg">local_shipping</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-[0.8125rem] text-primary truncate">Next-Day Mumbai &amp; Delhi NCR Dispatch</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant truncate">White-glove courier to Bengaluru, Hyderabad &amp; Dubai</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-lg">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-[0.8125rem] text-primary truncate">Kannauj Deg-Bhapka Authenticity Seal</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant truncate">Batch-numbered certification signed by Master Distiller</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-lg">ac_unit</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-[0.8125rem] text-primary truncate">Climate &amp; Cold-Chain Protected</span>
+<span class="font-body-sm text-[0.6875rem] text-on-surface-variant truncate">Insulated packaging safeguards precious naturals in transit</span>
+</div>
+</div>
+<!-- Regional Payment Rails Badging Strip -->
+<div class="pt-2 mt-1 flex items-center justify-between px-1 text-on-surface-variant/70 text-[0.65rem] font-label-sm uppercase tracking-wider">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-secondary">lock</span>
+<span>UPI • NetBanking • RuPay Platinum</span>
+</span>
+<span>Secure 256-Bit SSL</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Micro-interaction for Scent Accord Filtering
+  document.querySelectorAll('[data-accord-filter]').forEach(button => {
+    button.addEventListener('click', () => {
+      button.classList.toggle('ring-1');
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(22,24,21,0.06)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-2"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 w-16 h-12 transition-colors text-primary-container font-semibold" data-path="fragrance-catalogue" href="#"><span class="material-symbols-outlined text-2xl">local_florist</span><span class="font-label-sm text-[0.625rem] tracking-wider uppercase">Catalogue</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="the-scent-atelier-blending" href="#"><span class="material-symbols-outlined text-2xl">science</span><span class="font-label-sm text-[0.625rem] tracking-wider uppercase">Atelier</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="collections" href="#"><span class="material-symbols-outlined text-2xl">diamond</span><span class="font-label-sm text-[0.625rem] tracking-wider uppercase">Collections</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="vip-concierge" href="#"><span class="material-symbols-outlined text-2xl">support_agent</span><span class="font-label-sm text-[0.625rem] tracking-wider uppercase">Concierge</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="shopping-sac" href="#"><span class="material-symbols-outlined text-2xl">shopping_bag</span><span class="font-label-sm text-[0.625rem] tracking-wider uppercase">Sac</span></a></div></nav>
+
+</body></html>

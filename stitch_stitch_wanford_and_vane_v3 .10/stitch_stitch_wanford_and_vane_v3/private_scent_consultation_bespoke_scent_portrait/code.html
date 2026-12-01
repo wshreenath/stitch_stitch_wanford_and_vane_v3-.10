@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'outline-variant': '#c2c8c2', 'primary-fixed-dim': '#b0cdbd', 'on-secondary-container': '#785a1a', 'on-primary-container': '#769283', 'error': '#ba1a1a', 'surface-container': '#f0eee8', 'on-tertiary': '#ffffff', 'surface-container-high': '#ebe8e2', 'outline': '#727974', 'secondary-fixed': '#ffdea5', 'parchment-sand': '#F3EDE2', 'on-secondary': '#ffffff', 'on-surface': '#1c1c18', 'inverse-primary': '#b0cdbd', 'background': '#fcf9f3', 'surface': '#fcf9f3', 'primary-fixed': '#cce9d8', 'error-container': '#ffdad6', 'tertiary-fixed-dim': '#ffb598', 'on-primary': '#ffffff', 'on-tertiary-fixed': '#370e00', 'surface-container-highest': '#e5e2dc', 'on-surface-variant': '#424844', 'damask-rose': '#873D48', 'on-tertiary-container': '#d27148', 'inverse-surface': '#31312d', 'secondary-fixed-dim': '#e9c176', 'on-tertiary-fixed-variant': '#7b2f0a', 'primary-container': '#0f291e', 'secondary': '#775a19', 'on-secondary-fixed-variant': '#5d4201', 'tertiary-fixed': '#ffdbce', 'charcoal-flacon': '#161815', 'on-primary-fixed': '#062016', 'surface-variant': '#e5e2dc', 'antique-gold-bright': '#DFBE7B', 'on-error-container': '#93000a', 'inverse-on-surface': '#f3f0ea', 'surface-dim': '#dcdad4', 'surface-container-low': '#f6f3ed', 'on-primary-fixed-variant': '#324c3f', 'on-secondary-fixed': '#261900', 'surface-bright': '#fcf9f3', 'primary': '#00130a', 'secondary-container': '#fed488', 'surface-container-lowest': '#ffffff', 'tertiary': '#220600', 'on-background': '#1c1c18', 'tertiary-container': '#451400', 'surface-tint': '#4a6457', 'on-error': '#ffffff' }, borderRadius: { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, spacing: { 'space-xs': '0.25rem', 'space-sm': '0.5rem', 'gutter': '1.5rem', 'space-lg': '1.75rem', 'gutter-mobile': '1rem', 'space-md': '1rem', 'space-xl': '3rem', 'margin': '3rem', 'margin-mobile': '1.25rem' }, fontFamily: { 'body-md': ['Plus Jakarta Sans'], 'label-sm': ['Montserrat'], 'display': ['EB Garamond'], 'title-lg': ['EB Garamond'], 'headline-lg': ['EB Garamond'], 'body-lg': ['Plus Jakarta Sans'], 'title-md': ['Plus Jakarta Sans'], 'headline-sm': ['EB Garamond'], 'display-mobile': ['EB Garamond'], 'label-lg': ['Montserrat'], 'label-md': ['Montserrat'], 'body-sm': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['EB Garamond'], 'headline-md': ['EB Garamond'] }, fontSize: { 'body-md': ['0.9375rem', { lineHeight: '1.5rem', fontWeight: '400' }], 'label-sm': ['0.625rem', { lineHeight: '0.75rem', letterSpacing: '0.1em', fontWeight: '600' }], 'display': ['3.5rem', { lineHeight: '4rem', letterSpacing: '-0.01em', fontWeight: '500' }], 'title-lg': ['1.25rem', { lineHeight: '1.75rem', fontWeight: '600' }], 'headline-lg': ['2.5rem', { lineHeight: '3rem', fontWeight: '400' }], 'body-lg': ['1.125rem', { lineHeight: '1.75rem', fontWeight: '400' }], 'title-md': ['1rem', { lineHeight: '1.5rem', fontWeight: '600' }], 'headline-sm': ['1.5rem', { lineHeight: '2rem', fontWeight: '500' }], 'display-mobile': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.01em', fontWeight: '500' }], 'label-lg': ['0.75rem', { lineHeight: '1rem', letterSpacing: '0.15em', fontWeight: '600' }], 'label-md': ['0.6875rem', { lineHeight: '0.875rem', letterSpacing: '0.12em', fontWeight: '500' }], 'body-sm': ['0.8125rem', { lineHeight: '1.25rem', fontWeight: '400' }], 'headline-lg-mobile': ['1.75rem', { lineHeight: '2.25rem', fontWeight: '400' }], 'headline-md': ['2rem', { lineHeight: '2.5rem', fontWeight: '400' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(22,24,21,0.04)] pt-safe"><div class="bg-primary-container text-antique-gold-bright px-3 py-1 flex items-center justify-between overflow-x-auto text-[0.625rem] tracking-wider uppercase font-label-sm font-semibold"><div class="flex items-center gap-1.5 whitespace-nowrap"><span>MUMBAI • NEW DELHI • BENGALURU • DUBAI</span><span class="opacity-40">|</span><span>Free Express Delivery</span></div><button class="flex items-center gap-1 shrink-0 font-label-sm text-[0.625rem] text-antique-gold-bright/90 pl-2"><span>🇮🇳 INR (₹)</span><span class="material-symbols-outlined text-[12px]">expand_more</span></button></div><div class="h-16 px-gutter-mobile flex items-center justify-between gap-2"><div class="flex items-center gap-2"><img alt="WANFORD &amp; VANE Royal Crest Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg8X0pfNKHxoeCgau3Dbh0O_F5AkhQmpE2YOOdNpj27rd-3DHAlubbG-7XJynWVCVfg_zYrV_pL9Nf0SxDa3Xc8dGQEBa2HLuTB39jbCEXfhYlOvJVNfweoHBx4IFLvjrgMzlkx-hl1Y_Dd76DepUwwYA-omPChXEq04ZFUWiHzCgUQT7sR-19gRKQTIcq89TnY3VvML8r05RhLhvIBSgPEize-uPLO7eda9Abnl70"/><div class="flex flex-col"><span class="font-title-lg text-title-lg text-primary tracking-tight leading-none">WANFORD &amp; VANE</span><span class="font-label-sm text-[0.55rem] tracking-[0.2em] text-secondary uppercase">London &amp; Kannauj</span></div></div><div class="flex items-center gap-1"><button aria-label="Search Notes" class="w-11 h-11 flex items-center justify-center text-primary-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl">search</span></button><button aria-label="Bespoke Vault" class="w-11 h-11 flex items-center justify-center relative text-secondary active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl">bookmark</span><span class="absolute top-1.5 right-1.5 bg-damask-rose text-on-tertiary text-[0.55rem] font-label-sm font-semibold rounded-full px-1 py-0.5 leading-none">2</span></button><button aria-label="Velvet Sac" class="w-11 h-11 flex items-center justify-center relative text-primary-container active:scale-95 transition-transform"><span class="material-symbols-outlined text-xl">shopping_bag</span><span class="absolute top-1.5 right-1.5 bg-primary-container text-antique-gold-bright text-[0.55rem] font-label-sm font-semibold rounded-full px-1 py-0.5 leading-none ring-1 ring-antique-gold-bright/40">1</span></button><div class="pl-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-antique-gold-bright/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz4YQ7Ken4inXmF229irNkTadN774y77p982qLUQhAofhitwA1gBT5aGxriRmQsgVcc0HZe9GTPXFYf1QBQTfesRc9yh-FO_oFPm58Y0sgNz2X1Kxgx7QqnGXFnM0fW05jndsZ4weDyLYQExYR5Xq4i4ZvXDlHNpR4yr3dSxcSdS1flXu8_hyejciewiQDgUjgeq16QaKLvTnfC76Rc39MgudwbCIEiSYGhDoaeUTm"/></div></div></div></header><main class="flex flex-col relative w-full pt-24 bg-surface pb-28"><div class="flex flex-col w-full text-on-surface">
+<!-- Visual Hero / Editorial Header -->
+<section class="relative px-gutter-mobile pt-2 pb-6 flex flex-col gap-3">
+<!-- Visual Atmosphere Card Inspired by the Flacon & Spice Tray -->
+<div class="relative w-full rounded-xl overflow-hidden shadow-lg bg-surface-container-high aspect-[16/10] flex items-end p-5">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="An opulent golden glass perfume flacon with a handcrafted royal crown stopper resting upon an antique hand-carved teak tray. Around the bottle lie precious deep red Kashmiri saffron threads, natural amber resin tears, fragments of raw aged oud wood, and whole green cardamom pods bathed in soft afternoon library light streaming through a Victorian window." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkFvVRymCr-vnOA9L50juIHzT1k9HOyafSNjYheefZyynlBbaOJmHuy5bYwDL4iqcS6d6Z3pN3lfm66rhhLMo1-Q9IZj20_eLQVKb6IKze_IKVVPgnxKR5aH-PXU4XO0_YYnbK_gf2pYJJbc8c36gXfUgDtcYF-9zNBW8FYHbr6AHgDt03MATjwlye9IdvWwXpcEvsfCX4CZjBS4bKHaVMqyseSkWiA_yCaKL9cLjz')">
+</div>
+<!-- Soft Amber-Emerald gradient scrim for editorial legibility -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-[0.625rem] tracking-[0.25em] uppercase text-antique-gold-bright flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-antique-gold-bright"></span>
+          Wanford &amp; Vane • Bespoke Atelier
+        </span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary leading-tight font-display">
+          The Bespoke Scent Portrait
+        </h1>
+<p class="font-body-sm text-body-sm text-surface-container-low/90 max-w-[280px] leading-snug">
+          A private psychological &amp; olfactory calibration conducted by the Master Distillers of Kannauj and London.
+        </p>
+</div>
+</div>
+<!-- Stepper Indicator -->
+<div class="mt-2 bg-parchment-sand rounded-xl p-3.5 shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-label-md text-label-md uppercase text-secondary tracking-widest flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-antique-gold-bright" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+          Step 2 of 4
+        </span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-semibold">Calibration Phase</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full w-1/2 transition-all duration-500 rounded-full"></div>
+</div>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant leading-relaxed">
+        Your choices inform your Olfactory DNA Signature, which is preserved under wax seal in our heritage vault.
+      </p>
+</div>
+</section>
+<!-- Section 1: Interactive Scent Archetype Selector -->
+<section class="px-gutter-mobile py-2 flex flex-col gap-3">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-[0.6rem] uppercase tracking-widest text-secondary font-semibold">Chapter I</span>
+<span class="h-px flex-1 bg-surface-container-highest"></span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-display">The Dominant Archetype</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select the aromatic resonance that reflects your internal temperament.</p>
+</div>
+<div class="grid grid-cols-1 gap-2.5" id="archetype-grid">
+<!-- Sovereign Hermit -->
+<button class="archetype-card text-left p-3.5 rounded-xl bg-surface-container-low transition-all duration-200 active:scale-[0.99] shadow-sm relative group" data-archetype="hermit" onclick="selectArchetype(this)" type="button">
+<div class="flex items-start justify-between gap-3">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-[1.125rem] text-primary font-display">The Sovereign Hermit</span>
+<span class="text-[0.6rem] font-label-sm px-2 py-0.5 bg-surface-container-high rounded text-secondary uppercase font-semibold">Resinous &amp; Dry</span>
+</div>
+<p class="font-body-sm text-[0.78rem] text-on-surface-variant leading-relaxed">
+              Charred Assam agarwood, aged English oak casks, hand-rolled smoked tea leaves, and wild Omani frankincense.
+            </p>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 check-indicator transition-colors">
+<span class="material-symbols-outlined text-[14px] text-surface-container-lowest opacity-0 transition-opacity">check</span>
+</div>
+</div>
+</button>
+<!-- Deccan Monarch (Default Selected) -->
+<button class="archetype-card text-left p-3.5 rounded-xl bg-primary-container text-on-primary transition-all duration-200 active:scale-[0.99] shadow-md relative group is-selected" data-archetype="monarch" onclick="selectArchetype(this)" type="button">
+<div class="flex items-start justify-between gap-3">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-[1.125rem] text-antique-gold-bright font-display">The Deccan Monarch</span>
+<span class="text-[0.6rem] font-label-sm px-2 py-0.5 bg-antique-gold-bright/20 rounded text-antique-gold-bright uppercase font-semibold">Opulent Floral</span>
+</div>
+<p class="font-body-sm text-[0.78rem] text-primary-fixed leading-relaxed">
+              Slow-distilled Ruh Gulab (Kannauj Damascus rose), saffron threads, crushed cardamom pods, and creamy Mysore sandalwood.
+            </p>
+</div>
+<div class="w-5 h-5 rounded-full bg-antique-gold-bright flex items-center justify-center shrink-0 check-indicator transition-colors">
+<span class="material-symbols-outlined text-[14px] text-primary-container opacity-100 transition-opacity">check</span>
+</div>
+</div>
+</button>
+<!-- Monsoon Mystic -->
+<button class="archetype-card text-left p-3.5 rounded-xl bg-surface-container-low transition-all duration-200 active:scale-[0.99] shadow-sm relative group" data-archetype="mystic" onclick="selectArchetype(this)" type="button">
+<div class="flex items-start justify-between gap-3">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-[1.125rem] text-primary font-display">The Monsoon Mystic</span>
+<span class="text-[0.6rem] font-label-sm px-2 py-0.5 bg-surface-container-high rounded text-secondary uppercase font-semibold">Earthy Terroir</span>
+</div>
+<p class="font-body-sm text-[0.78rem] text-on-surface-variant leading-relaxed">
+              Baked earthenware petrichor (Mitti Attar), distilled green Ruh Khus roots, night-blooming lotus, and damp banyan leaves.
+            </p>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 check-indicator transition-colors">
+<span class="material-symbols-outlined text-[14px] text-surface-container-lowest opacity-0 transition-opacity">check</span>
+</div>
+</div>
+</button>
+<!-- St. James Aristocrat -->
+<button class="archetype-card text-left p-3.5 rounded-xl bg-surface-container-low transition-all duration-200 active:scale-[0.99] shadow-sm relative group" data-archetype="aristocrat" onclick="selectArchetype(this)" type="button">
+<div class="flex items-start justify-between gap-3">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-[1.125rem] text-primary font-display">The St. James Aristocrat</span>
+<span class="text-[0.6rem] font-label-sm px-2 py-0.5 bg-surface-container-high rounded text-secondary uppercase font-semibold">Noble Fougère</span>
+</div>
+<p class="font-body-sm text-[0.78rem] text-on-surface-variant leading-relaxed">
+              Sparkling cold-pressed bergamot peel, Norfolk wild lavender sprigs, powdery Florentine orris butter, and quiet white musk.
+            </p>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 check-indicator transition-colors">
+<span class="material-symbols-outlined text-[14px] text-surface-container-lowest opacity-0 transition-opacity">check</span>
+</div>
+</div>
+</button>
+</div>
+</section>
+<!-- Section 2: Climate & Skin Chemistry Matrix -->
+<section class="px-gutter-mobile py-4 flex flex-col gap-3">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-[0.6rem] uppercase tracking-widest text-secondary font-semibold">Chapter II</span>
+<span class="h-px flex-1 bg-surface-container-highest"></span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-display">Climate &amp; Wear Chemistry</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Calibrating compound longevity against ambient humidity and cutaneous absorption.</p>
+</div>
+<!-- Ambient Climate Selector -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2.5 shadow-sm">
+<span class="font-label-md text-label-md text-primary uppercase font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">cloud</span>
+        Primary Wearing Environment
+      </span>
+<div class="grid grid-cols-1 gap-2" id="climate-options">
+<label class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer transition-colors active:bg-surface-container">
+<div class="flex flex-col">
+<span class="font-title-md text-[0.875rem] text-primary font-semibold">Humid Coastal</span>
+<span class="font-body-sm text-[0.7rem] text-on-surface-variant">Mumbai, Singapore, Chennai • High Sillage Dispersion</span>
+</div>
+<input checked="" class="accent-primary-container w-4 h-4" name="climate" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer transition-colors active:bg-surface-container">
+<div class="flex flex-col">
+<span class="font-title-md text-[0.875rem] text-primary font-semibold">Dry Heat &amp; Arid</span>
+<span class="font-body-sm text-[0.7rem] text-on-surface-variant">New Delhi, Jaipur, Dubai • High Base Fixation Needed</span>
+</div>
+<input class="accent-primary-container w-4 h-4" name="climate" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer transition-colors active:bg-surface-container">
+<div class="flex flex-col">
+<span class="font-title-md text-[0.875rem] text-primary font-semibold">Temperate &amp; Climate-Controlled</span>
+<span class="font-body-sm text-[0.7rem] text-on-surface-variant">London, Bengaluru, Private Salon Interiors</span>
+</div>
+<input class="accent-primary-container w-4 h-4" name="climate" type="radio"/>
+</label>
+</div>
+</div>
+<!-- Cutaneous Profile -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2.5 shadow-sm">
+<span class="font-label-md text-label-md text-primary uppercase font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">fingerprint</span>
+        Dermal Absorption Profile
+      </span>
+<div class="grid grid-cols-3 gap-2" id="skin-profile-options">
+<button class="skin-btn p-2.5 rounded-lg bg-primary-container text-on-primary flex flex-col items-center text-center gap-1 shadow-sm" onclick="selectSkin(this)" type="button">
+<span class="font-label-sm text-[0.7rem] font-semibold text-antique-gold-bright uppercase">Warm Radiant</span>
+<span class="text-[0.625rem] text-primary-fixed leading-tight">Amplifies heart florals</span>
+</button>
+<button class="skin-btn p-2.5 rounded-lg bg-surface-container-lowest text-on-surface flex flex-col items-center text-center gap-1 shadow-sm" onclick="selectSkin(this)" type="button">
+<span class="font-label-sm text-[0.7rem] font-semibold text-primary uppercase">Absorbent</span>
+<span class="text-[0.625rem] text-on-surface-variant leading-tight">High resin density</span>
+</button>
+<button class="skin-btn p-2.5 rounded-lg bg-surface-container-lowest text-on-surface flex flex-col items-center text-center gap-1 shadow-sm" onclick="selectSkin(this)" type="button">
+<span class="font-label-sm text-[0.7rem] font-semibold text-primary uppercase">Equilibrated</span>
+<span class="text-[0.625rem] text-on-surface-variant leading-tight">Linear progression</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section 3: Olfactory Memories & Emotional Anchor -->
+<section class="px-gutter-mobile py-2 flex flex-col gap-3">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-[0.6rem] uppercase tracking-widest text-secondary font-semibold">Chapter III</span>
+<span class="h-px flex-1 bg-surface-container-highest"></span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-display">Emotional Anchors</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tap the subconscious memory prompt that evokes absolute tranquility.</p>
+</div>
+<div class="grid grid-cols-2 gap-2" id="anchor-chips">
+<button class="anchor-btn text-left p-3 rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1 active:scale-[0.98] transition-transform is-active bg-parchment-sand text-primary" onclick="toggleAnchor(this)" type="button">
+<span class="material-symbols-outlined text-secondary text-lg">water_drop</span>
+<span class="font-title-md text-[0.75rem] font-semibold leading-tight">Childhood Monsoon in the Orchard</span>
+<span class="text-[0.65rem] text-on-surface-variant leading-tight">Ruh Khus &amp; damp mango wood</span>
+</button>
+<button class="anchor-btn text-left p-3 rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1 active:scale-[0.98] transition-transform" onclick="toggleAnchor(this)" type="button">
+<span class="material-symbols-outlined text-secondary text-lg">menu_book</span>
+<span class="font-title-md text-[0.75rem] font-semibold leading-tight">Mayfair Library at Midnight</span>
+<span class="text-[0.65rem] text-on-surface-variant leading-tight">Calfskin leather, pipe amber &amp; dust</span>
+</button>
+<button class="anchor-btn text-left p-3 rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1 active:scale-[0.98] transition-transform" onclick="toggleAnchor(this)" type="button">
+<span class="material-symbols-outlined text-secondary text-lg">temple_buddhist</span>
+<span class="font-title-md text-[0.75rem] font-semibold leading-tight">Sacred Mandir at Sandhya Dusk</span>
+<span class="text-[0.65rem] text-on-surface-variant leading-tight">Camphor, marigold petals &amp; brass</span>
+</button>
+<button class="anchor-btn text-left p-3 rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1 active:scale-[0.98] transition-transform" onclick="toggleAnchor(this)" type="button">
+<span class="material-symbols-outlined text-secondary text-lg">styler</span>
+<span class="font-title-md text-[0.75rem] font-semibold leading-tight">Royal Shehnai Pavilion</span>
+<span class="text-[0.65rem] text-on-surface-variant leading-tight">Spiced saffron syrup &amp; Kashmiri silk</span>
+</button>
+</div>
+</section>
+<!-- Section 4: Consultation Format & Master Nose Selection -->
+<section class="px-gutter-mobile py-4 flex flex-col gap-3">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-[0.6rem] uppercase tracking-widest text-secondary font-semibold">Chapter IV</span>
+<span class="h-px flex-1 bg-surface-container-highest"></span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-display">Parlour Experience &amp; Master Nose</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Choose your private engagement environment.</p>
+</div>
+<!-- Format Tabs -->
+<div class="grid grid-cols-2 gap-2 p-1 bg-surface-container-highest rounded-xl">
+<button class="py-2.5 px-2 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col items-center text-center" id="btn-format-salon" onclick="switchFormat(this, 'salon')" type="button">
+<span class="font-label-sm text-[0.68rem] font-semibold text-primary uppercase">Private Salon</span>
+<span class="text-[0.6rem] text-on-surface-variant">Flagship Suite</span>
+</button>
+<button class="py-2.5 px-2 rounded-lg text-on-surface-variant flex flex-col items-center text-center" id="btn-format-virtual" onclick="switchFormat(this, 'virtual')" type="button">
+<span class="font-label-sm text-[0.68rem] font-semibold uppercase">Virtual Concierge</span>
+<span class="text-[0.6rem] text-on-surface-variant">With 8-Vial Chest</span>
+</button>
+</div>
+<!-- Format Details Card -->
+<div class="p-4 rounded-xl bg-parchment-sand shadow-sm flex flex-col gap-2" id="format-details">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-xl">chair</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Flagship Salon Parlour Protocol</span>
+</div>
+<p class="font-body-sm text-[0.8rem] text-on-surface leading-relaxed">
+        Hosted in our secluded private chambers (Colaba, Mumbai or Mayfair, London). Enjoy bespoke crystal bell-jar olfaction tastings accompanied by vintage single-estate Darjeeling Muscatel tea pairings.
+      </p>
+<div class="flex items-center gap-2 pt-1 text-[0.7rem] text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Duration: 75 Minutes • Private Scent Sommelier Accompaniment</span>
+</div>
+</div>
+<!-- Master Perfumer Selection -->
+<div class="flex flex-col gap-2 mt-1">
+<span class="font-label-md text-label-md text-primary uppercase font-semibold">Select Commissioned Master Nose</span>
+<div class="grid grid-cols-1 gap-2" id="nose-selector">
+<!-- Edward Wanford -->
+<label class="p-3 rounded-xl bg-surface-container-low flex items-center justify-between cursor-pointer shadow-sm active:bg-surface-container">
+<div class="flex items-center gap-3">
+<div class="relative w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Portrait of an esteemed British master perfumer in his late fifties with tailored linen tweed waistcoat and silver spectacles, standing amidst apothecary brass scales and glass flacons in a London atelier." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnd9pOxP1TDTzbGpwvv-brj6Uc5mCAl9SFQLUZBb9XWlyoSfIQM7_y3nxC6mfYXf9ltIp45uYgWchYMmj3QmJBPevJa084v3jA1A4VKz1YT3RcrYyeroZnqvJxTfJv2gDKpLnkRBkg2mKg0S6NWREo6sI9suW6vrhwbzL7w38iISXIr-rxi13eXOuqm3QGu_RAiXew_YCsYV6Ei_OnV8J5Q3piq8PEq5DXrvt-25cR"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[1rem] text-primary font-display font-medium">Edward Wanford</span>
+<span class="font-body-sm text-[0.7rem] text-on-surface-variant">6th Generation Nose • London Mayfair Suite</span>
+<span class="font-label-sm text-[0.6rem] text-secondary font-semibold uppercase">Speciality: Chypre &amp; Victorian Florals</span>
+</div>
+</div>
+<input checked="" class="accent-primary-container w-4 h-4" name="master_nose" type="radio"/>
+</label>
+<!-- Pandit Ramdas -->
+<label class="p-3 rounded-xl bg-surface-container-low flex items-center justify-between cursor-pointer shadow-sm active:bg-surface-container">
+<div class="flex items-center gap-3">
+<div class="relative w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Distinguished fourth-generation Indian master attar distiller Pandit Ramdas with serene expression, wearing an off-white tussar silk kurta, examining aged copper deg-bhapka distillation stills in Kannauj." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByoZiWpXqRelx1OJzTqYVoLuYDurpO49aFomZaVfd8tcl75kDCi4873o9b7Rm4cJ4QXlU9LYBZwbjcLP-59WPivpexzoslZfutwImUER9H54HGoX0s84ZS4BnOTQK-yQg6L-4Yl2AciLoXx4yFEzyfSDmH1XYTktmGfLuvdwDSd74d0poPEHocC-X60AWUBEnoVai16zPMPWBwZt8so8uYVKfAEETZx0C05TvCtMwr"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[1rem] text-primary font-display font-medium">Pandit Ramdas</span>
+<span class="font-body-sm text-[0.7rem] text-on-surface-variant">Kannauj 4th-Gen Master Hydro-Distiller</span>
+<span class="font-label-sm text-[0.6rem] text-secondary font-semibold uppercase">Speciality: Rare Sandalwood, Mitti &amp; Ouds</span>
+</div>
+</div>
+<input class="accent-primary-container w-4 h-4" name="master_nose" type="radio"/>
+</label>
+</div>
+</div>
+<!-- Date & Slot Picker -->
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2.5 shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary uppercase font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">calendar_month</span>
+          Exclusive Session Availability
+        </span>
+<span class="font-label-sm text-[0.625rem] text-secondary font-semibold uppercase">IST / GST Synchronized</span>
+</div>
+<!-- Date Carousel Pill row -->
+<div class="flex gap-2 overflow-x-auto pb-1">
+<button class="px-3 py-2 rounded-lg bg-primary-container text-antique-gold-bright flex flex-col items-center shrink-0 min-w-[62px]" type="button">
+<span class="font-label-sm text-[0.6rem] uppercase">Thu</span>
+<span class="font-title-md text-[1rem] font-bold">24</span>
+<span class="font-label-sm text-[0.55rem] uppercase opacity-80">Oct</span>
+</button>
+<button class="px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface flex flex-col items-center shrink-0 min-w-[62px]" type="button">
+<span class="font-label-sm text-[0.6rem] uppercase text-on-surface-variant">Fri</span>
+<span class="font-title-md text-[1rem] font-bold">25</span>
+<span class="font-label-sm text-[0.55rem] uppercase text-on-surface-variant">Oct</span>
+</button>
+<button class="px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface flex flex-col items-center shrink-0 min-w-[62px]" type="button">
+<span class="font-label-sm text-[0.6rem] uppercase text-on-surface-variant">Sat</span>
+<span class="font-title-md text-[1rem] font-bold">26</span>
+<span class="font-label-sm text-[0.55rem] uppercase text-on-surface-variant">Oct</span>
+</button>
+<button class="px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface flex flex-col items-center shrink-0 min-w-[62px]" type="button">
+<span class="font-label-sm text-[0.6rem] uppercase text-on-surface-variant">Sun</span>
+<span class="font-title-md text-[1rem] font-bold">27</span>
+<span class="font-label-sm text-[0.55rem] uppercase text-on-surface-variant">Oct</span>
+</button>
+</div>
+<!-- Time Slot Pill row -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="p-2 rounded-lg bg-surface-container-lowest text-left flex items-center justify-between text-[0.75rem] font-medium text-on-surface" type="button">
+<span>11:30 AM IST</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">schedule</span>
+</button>
+<button class="p-2 rounded-lg bg-primary-container text-left flex items-center justify-between text-[0.75rem] font-medium text-antique-gold-bright" type="button">
+<span>04:00 PM IST</span>
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section 5: Consultation Investment & Heritage Guarantee -->
+<section class="px-gutter-mobile py-2 pb-6 flex flex-col gap-3">
+<div class="p-4 rounded-xl bg-surface-container-high shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[0.65rem] tracking-wider uppercase text-secondary font-semibold">Atelier Investment</span>
+<span class="font-headline-sm text-[1.25rem] text-primary font-display font-semibold">₹6,500</span>
+</div>
+<div class="h-px bg-surface-variant w-full"></div>
+<div class="flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-lg shrink-0 mt-0.5">verified</span>
+<div class="flex flex-col">
+<span class="font-title-md text-[0.8rem] font-semibold text-primary">100% Value Redirection Guarantee</span>
+<p class="font-body-sm text-[0.72rem] text-on-surface-variant leading-relaxed">
+            Your entire consultation fee of ₹6,500 is directly credited toward your final bespoke 100ml personalized flacon or any commissioned Discovery Chest.
+          </p>
+</div>
+</div>
+</div>
+<!-- Trust Badges Strip -->
+<div class="flex items-center justify-center gap-4 py-2 px-1 text-on-surface-variant text-[0.65rem] font-label-sm tracking-wider uppercase">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">lock</span>
+<span>Secure UPI &amp; Cards</span>
+</div>
+<span class="opacity-30">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">verified_user</span>
+<span>Kannauj Royal Warrant</span>
+</div>
+<span class="opacity-30">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">flight</span>
+<span>Global Delivery</span>
+</div>
+</div>
+</section>
+<!-- Sticky Reservation Action Bar -->
+<div class="sticky bottom-16 z-40 bg-surface/95 backdrop-blur-xl shadow-lg p-gutter-mobile">
+<div class="flex flex-col gap-1.5 max-w-lg mx-auto">
+<button class="w-full bg-primary-container text-antique-gold-bright py-3.5 px-4 rounded-lg shadow-md font-label-lg text-label-lg tracking-[0.18em] uppercase font-semibold flex items-center justify-between active:scale-[0.99] transition-transform" onclick="confirmBooking(this)" type="button">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+<span>Reserve Bespoke Portrait</span>
+</span>
+<span class="font-display font-medium text-base tracking-normal">₹6,500</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-[0.625rem] text-on-surface-variant font-label-sm">
+<span>Instant UPI (GPay, PhonePe, Paytm)</span>
+<span class="opacity-40">•</span>
+<span>Private Concierge Follow-up via WhatsApp</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function selectArchetype(selectedCard) {
+    const cards = document.querySelectorAll('.archetype-card');
+    cards.forEach(card => {
+      card.classList.remove('bg-primary-container', 'text-on-primary', 'is-selected', 'shadow-md');
+      card.classList.add('bg-surface-container-low', 'shadow-sm');
+      
+      const title = card.querySelector('h2, span.font-display');
+      if (title) {
+        title.classList.remove('text-antique-gold-bright');
+        title.classList.add('text-primary');
+      }
+      
+      const badge = card.querySelector('.font-label-sm');
+      if (badge) {
+        badge.classList.remove('bg-antique-gold-bright/20', 'text-antique-gold-bright');
+        badge.classList.add('bg-surface-container-high', 'text-secondary');
+      }
+
+      const bodyText = card.querySelector('p');
+      if (bodyText) {
+        bodyText.classList.remove('text-primary-fixed');
+        bodyText.classList.add('text-on-surface-variant');
+      }
+
+      const indicator = card.querySelector('.check-indicator');
+      if (indicator) {
+        indicator.classList.remove('bg-antique-gold-bright');
+        indicator.classList.add('bg-surface-container-highest');
+        const icon = indicator.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.remove('text-primary-container', 'opacity-100');
+          icon.classList.add('opacity-0');
+        }
+      }
+    });
+
+    // Apply Active State to selected card
+    selectedCard.classList.remove('bg-surface-container-low', 'shadow-sm');
+    selectedCard.classList.add('bg-primary-container', 'text-on-primary', 'is-selected', 'shadow-md');
+    
+    const activeTitle = selectedCard.querySelector('span.font-display');
+    if (activeTitle) {
+      activeTitle.classList.remove('text-primary');
+      activeTitle.classList.add('text-antique-gold-bright');
+    }
+
+    const activeBadge = selectedCard.querySelector('.font-label-sm');
+    if (activeBadge) {
+      activeBadge.classList.remove('bg-surface-container-high', 'text-secondary');
+      activeBadge.classList.add('bg-antique-gold-bright/20', 'text-antique-gold-bright');
+    }
+
+    const activeBody = selectedCard.querySelector('p');
+    if (activeBody) {
+      activeBody.classList.remove('text-on-surface-variant');
+      activeBody.classList.add('text-primary-fixed');
+    }
+
+    const activeIndicator = selectedCard.querySelector('.check-indicator');
+    if (activeIndicator) {
+      activeIndicator.classList.remove('bg-surface-container-highest');
+      activeIndicator.classList.add('bg-antique-gold-bright');
+      const activeIcon = activeIndicator.querySelector('.material-symbols-outlined');
+      if (activeIcon) {
+        activeIcon.classList.remove('opacity-0');
+        activeIcon.classList.add('text-primary-container', 'opacity-100');
+      }
+    }
+  }
+
+  function selectSkin(btn) {
+    const buttons = document.querySelectorAll('.skin-btn');
+    buttons.forEach(b => {
+      b.classList.remove('bg-primary-container', 'text-on-primary');
+      b.classList.add('bg-surface-container-lowest', 'text-on-surface');
+      const label = b.querySelector('span:first-child');
+      if (label) {
+        label.classList.remove('text-antique-gold-bright');
+        label.classList.add('text-primary');
+      }
+      const desc = b.querySelector('span:last-child');
+      if (desc) {
+        desc.classList.remove('text-primary-fixed');
+        desc.classList.add('text-on-surface-variant');
+      }
+    });
+
+    btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+    btn.classList.add('bg-primary-container', 'text-on-primary');
+    const activeLabel = btn.querySelector('span:first-child');
+    if (activeLabel) {
+      activeLabel.classList.remove('text-primary');
+      activeLabel.classList.add('text-antique-gold-bright');
+    }
+    const activeDesc = btn.querySelector('span:last-child');
+    if (activeDesc) {
+      activeDesc.classList.remove('text-on-surface-variant');
+      activeDesc.classList.add('text-primary-fixed');
+    }
+  }
+
+  function toggleAnchor(btn) {
+    const all = document.querySelectorAll('.anchor-btn');
+    all.forEach(b => {
+      b.classList.remove('bg-parchment-sand', 'is-active');
+      b.classList.add('bg-surface-container-low');
+    });
+    btn.classList.remove('bg-surface-container-low');
+    btn.classList.add('bg-parchment-sand', 'is-active');
+  }
+
+  function switchFormat(clickedBtn, format) {
+    const btnSalon = document.getElementById('btn-format-salon');
+    const btnVirtual = document.getElementById('btn-format-virtual');
+    const details = document.getElementById('format-details');
+
+    if (format === 'salon') {
+      btnSalon.className = 'py-2.5 px-2 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col items-center text-center';
+      btnSalon.querySelector('span:first-child').className = 'font-label-sm text-[0.68rem] font-semibold text-primary uppercase';
+      
+      btnVirtual.className = 'py-2.5 px-2 rounded-lg text-on-surface-variant flex flex-col items-center text-center';
+      btnVirtual.querySelector('span:first-child').className = 'font-label-sm text-[0.68rem] font-semibold uppercase';
+
+      details.innerHTML = `
+        <div class="flex items-center gap-2 text-secondary">
+          <span class="material-symbols-outlined text-xl">chair</span>
+          <span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Flagship Salon Parlour Protocol</span>
+        </div>
+        <p class="font-body-sm text-[0.8rem] text-on-surface leading-relaxed">
+          Hosted in our secluded private chambers (Colaba, Mumbai or Mayfair, London). Enjoy bespoke crystal bell-jar olfaction tastings accompanied by vintage single-estate Darjeeling Muscatel tea pairings.
+        </p>
+        <div class="flex items-center gap-2 pt-1 text-[0.7rem] text-secondary">
+          <span class="material-symbols-outlined text-[16px]">verified_user</span>
+          <span>Duration: 75 Minutes • Private Scent Sommelier Accompaniment</span>
+        </div>
+      `;
+    } else {
+      btnVirtual.className = 'py-2.5 px-2 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col items-center text-center';
+      btnVirtual.querySelector('span:first-child').className = 'font-label-sm text-[0.68rem] font-semibold text-primary uppercase';
+
+      btnSalon.className = 'py-2.5 px-2 rounded-lg text-on-surface-variant flex flex-col items-center text-center';
+      btnSalon.querySelector('span:first-child').className = 'font-label-sm text-[0.68rem] font-semibold uppercase';
+
+      details.innerHTML = `
+        <div class="flex items-center gap-2 text-secondary">
+          <span class="material-symbols-outlined text-xl">featured_seasonal_and_gifts</span>
+          <span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Virtual Atelier with Tasting Chest</span>
+        </div>
+        <p class="font-body-sm text-[0.8rem] text-on-surface leading-relaxed">
+          An encrypted 60-minute video session with your chosen Master Nose. An artisanal lacquered wooden chest with 8 hand-filled pure distillations will be courier-dispatched to your residence 48 hours prior.
+        </p>
+        <div class="flex items-center gap-2 pt-1 text-[0.7rem] text-secondary">
+          <span class="material-symbols-outlined text-[16px]">local_shipping</span>
+          <span>Complimentary White-Glove Courier Delivery to India &amp; GCC</span>
+        </div>
+      `;
+    }
+  }
+
+  function confirmBooking(button) {
+    const originalContent = button.innerHTML;
+    button.innerHTML = `
+      <span class="flex items-center justify-center gap-2 w-full">
+        <span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span>
+        <span>Securing Atelier Session...</span>
+      </span>
+    `;
+    setTimeout(() => {
+      button.innerHTML = `
+        <span class="flex items-center justify-center gap-2 w-full text-antique-gold-bright">
+          <span class="material-symbols-outlined text-[18px]">done_all</span>
+          <span>Session Reserved • Concierge Dispatched</span>
+        </span>
+      `;
+    }, 1200);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(22,24,21,0.06)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center gap-0.5 w-14 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="fragrance-catalogue-discovery" href="#"><span class="material-symbols-outlined text-2xl">local_florist</span><span class="font-label-sm text-[0.58rem] tracking-wider uppercase">Catalogue</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-14 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="interactive-kit-discovery" href="#"><span class="material-symbols-outlined text-2xl">featured_seasonal_and_gifts</span><span class="font-label-sm text-[0.58rem] tracking-wider uppercase">Discovery</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 w-14 h-12 transition-colors text-primary-container font-semibold" data-path="bespoke-consultation-parlour" href="#"><span class="material-symbols-outlined text-2xl">auto_awesome</span><span class="font-label-sm text-[0.58rem] tracking-wider uppercase">Consult</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-14 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="vip-concierge" href="#"><span class="material-symbols-outlined text-2xl">support_agent</span><span class="font-label-sm text-[0.58rem] tracking-wider uppercase">Concierge</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-14 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="shopping-sac" href="#"><span class="material-symbols-outlined text-2xl">shopping_bag</span><span class="font-label-sm text-[0.58rem] tracking-wider uppercase">Sac</span></a></div></nav></body></html>

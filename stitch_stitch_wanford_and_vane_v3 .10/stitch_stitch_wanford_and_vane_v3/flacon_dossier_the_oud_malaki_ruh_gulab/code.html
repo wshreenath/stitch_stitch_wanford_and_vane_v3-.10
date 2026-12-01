@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#785a1a", "outline": "#727974", "surface-container": "#f0eee8", "surface-container-highest": "#e5e2dc", "tertiary": "#220600", "on-error": "#ffffff", "on-tertiary-fixed-variant": "#7b2f0a", "on-secondary-fixed": "#261900", "on-secondary": "#ffffff", "on-primary-fixed": "#062016", "error-container": "#ffdad6", "on-error-container": "#93000a", "primary-fixed-dim": "#b0cdbd", "surface-variant": "#e5e2dc", "tertiary-container": "#451400", "tertiary-fixed-dim": "#ffb598", "damask-rose": "#873D48", "primary": "#00130a", "on-primary-container": "#769283", "on-primary-fixed-variant": "#324c3f", "surface-container-high": "#ebe8e2", "tertiary-fixed": "#ffdbce", "surface-container-low": "#f6f3ed", "on-surface-variant": "#424844", "surface-dim": "#dcdad4", "parchment-sand": "#F3EDE2", "error": "#ba1a1a", "secondary-container": "#fed488", "on-surface": "#1c1c18", "on-secondary-fixed-variant": "#5d4201", "on-tertiary": "#ffffff", "charcoal-flacon": "#161815", "on-tertiary-fixed": "#370e00", "secondary-fixed-dim": "#e9c176", "surface-container-lowest": "#ffffff", "surface-tint": "#4a6457", "background": "#fcf9f3", "on-background": "#1c1c18", "inverse-surface": "#31312d", "antique-gold-bright": "#DFBE7B", "inverse-on-surface": "#f3f0ea", "on-tertiary-container": "#d27148", "on-primary": "#ffffff", "primary-container": "#0f291e", "inverse-primary": "#b0cdbd", "surface": "#fcf9f3", "primary-fixed": "#cce9d8", "surface-bright": "#fcf9f3", "secondary": "#775a19", "outline-variant": "#c2c8c2", "secondary-fixed": "#ffdea5" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.75rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "1.25rem", "space-md": "1rem", "space-xl": "3rem", "margin": "3rem" }, "fontFamily": { "title-lg": ["EB Garamond"], "headline-lg-mobile": ["EB Garamond"], "headline-md": ["EB Garamond"], "display": ["EB Garamond"], "headline-sm": ["EB Garamond"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Montserrat"], "label-md": ["Montserrat"], "title-md": ["Plus Jakarta Sans"], "label-lg": ["Montserrat"], "headline-lg": ["EB Garamond"], "body-md": ["Plus Jakarta Sans"], "display-mobile": ["EB Garamond"], "body-lg": ["Plus Jakarta Sans"] }, "fontSize": { "title-lg": ["1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" }], "headline-lg-mobile": ["1.75rem", { "lineHeight": "2.25rem", "fontWeight": "400" }], "headline-md": ["2rem", { "lineHeight": "2.5rem", "fontWeight": "400" }], "display": ["3.5rem", { "lineHeight": "4rem", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-sm": ["1.5rem", { "lineHeight": "2rem", "fontWeight": "500" }], "body-sm": ["0.8125rem", { "lineHeight": "1.25rem", "fontWeight": "400" }], "label-sm": ["0.625rem", { "lineHeight": "0.75rem", "letterSpacing": "0.1em", "fontWeight": "600" }], "label-md": ["0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.12em", "fontWeight": "500" }], "title-md": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "600" }], "label-lg": ["0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.15em", "fontWeight": "600" }], "headline-lg": ["2.5rem", { "lineHeight": "3rem", "fontWeight": "400" }], "body-md": ["0.9375rem", { "lineHeight": "1.5rem", "fontWeight": "400" }], "display-mobile": ["2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-full"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-xs flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Return" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back_ios_new</span></button><div class="flex flex-col"><span class="font-label-sm text-label-sm tracking-[0.15em] text-secondary uppercase">WANFORD &amp; VANE</span><h1 class="font-title-lg text-title-lg font-semibold tracking-tight text-primary leading-none">Flacon Dossier</h1></div></div><div class="flex items-center gap-space-xs"><a class="relative w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors" data-path="vault-wishlist" href="#"><span class="material-symbols-outlined text-[20px]">favorite</span><span class="absolute top-2 right-2 w-4 h-4 rounded-full bg-damask-rose text-on-error font-label-sm text-label-sm flex items-center justify-center font-bold">2</span></a><a class="relative w-11 h-11 flex items-center justify-center text-on-surface hover:text-secondary transition-colors" data-path="apothecary-hamper" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="absolute top-2 right-2 w-4 h-4 rounded-full bg-primary-container text-antique-gold-bright font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs mr-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface min-h-screen pb-safe"><div class="flex flex-col w-full pb-32">
+<!-- Visual Stage & High-Luxury Gallery -->
+<div class="relative w-full overflow-hidden bg-surface-container-low">
+<div class="relative w-full aspect-[4/5] max-h-[520px]">
+<img alt="Wanford and Vane Royal Oud and Saffron extrait de parfum flacon" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida/ALJJyrCpP_IKmkyauLV9vx8i1PsuF_fM0LjmTGkTCfToOvPSfQ-dff67o_s5gfFKIwQfH2Hz53orxPa-Th9denq57dONin035pYlmwpEn-QJTMWmM6t1oPV29vaiBTTrVV59GC5BilvwtY9RGZnIKOX7UDPnfErIbxhg-io71PSLK8uLxaWeYo8z4Z98XSQFsB4IlTYPG6JpeuuKFZVuDOI0ooPVtFNcO__PZL0SsFOk137feg"/>
+<!-- Ambient Gradient Shadow for Readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-primary/20 pointer-events-none"></div>
+<!-- Provenance Badges Overlay Top -->
+<div class="absolute top-4 left-4 right-4 flex flex-wrap items-center gap-2 pointer-events-none">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/90 text-antique-gold-bright backdrop-blur-md shadow-sm">
+<span class="material-symbols-outlined text-[13px] text-antique-gold-bright" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">Lot 18/50 • Kannauj</span>
+</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-lowest/80 text-primary backdrop-blur-md shadow-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">32% Grand Cru</span>
+</span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-lowest/80 text-primary backdrop-blur-md shadow-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">20h+ Sillage</span>
+</span>
+</div>
+<!-- Monogram Live Overlay on Bottle Base -->
+<div class="absolute bottom-16 inset-x-6 flex justify-center pointer-events-none">
+<div class="px-4 py-1.5 rounded-full bg-primary/80 backdrop-blur-md shadow-lg flex items-center gap-2 transition-all duration-300">
+<span class="material-symbols-outlined text-antique-gold-bright text-[15px]">edit_note</span>
+<span class="font-label-md text-label-md text-antique-gold-bright uppercase tracking-widest">
+            Bespoke Calligraphy: <span class="font-title-lg text-antique-gold-bright italic font-normal tracking-normal" id="overlay-monogram">A.S. • 1895</span>
+</span>
+</div>
+</div>
+<!-- Quick Action Ambient Floating Bar -->
+<div class="absolute bottom-3 inset-x-4 flex items-center justify-between pointer-events-auto">
+<button class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container-lowest/90 text-primary shadow-md backdrop-blur-md active:scale-95 transition-transform" id="perfumer-audio-btn">
+<span class="material-symbols-outlined text-damask-rose text-[18px]">volume_up</span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase font-semibold">Perfumer Notes (1m 45s)</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest/90 text-damask-rose shadow-md backdrop-blur-md flex items-center justify-center active:scale-90 transition-transform" id="vault-toggle-btn">
+<span class="material-symbols-outlined text-[20px]" id="vault-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest/90 text-on-surface shadow-md backdrop-blur-md flex items-center justify-center active:scale-90 transition-transform" id="share-btn">
+<span class="material-symbols-outlined text-[19px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Pill: Vault Toast -->
+<div class="mx-4 mt-2 px-4 py-2 bg-primary-container text-antique-gold-bright rounded-full flex items-center justify-between shadow-md transition-opacity duration-300" id="vault-toast">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-antique-gold-bright text-[16px]" style="font-variation-settings: 'FILL' 1;">bookmark_added</span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-medium">Secured in Patron Private Vault</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-primary-container underline uppercase">View</span>
+</div>
+<!-- Editorial Product Brief & Royal Header -->
+<div class="px-5 pt-5 pb-4 flex flex-col">
+<!-- Sub-heading & Ratings -->
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-secondary font-semibold">Royal Woody Oriental • Grand Cru</span>
+<div class="flex items-center gap-1 text-on-secondary-container">
+<span class="material-symbols-outlined text-antique-gold-bright text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.98</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(284)</span>
+</div>
+</div>
+<!-- Title & Regional Distillation -->
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-serif font-normal leading-tight tracking-tight">
+      The Oud Malaki &amp; Ruh Gulab
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed">
+      Slow-matured over 180 days in charred Indian oak casks. An opulent union of Mysore Santal, wild-distilled Assam Agarwood, and morning-harvest Damask Rose from Kannauj.
+    </p>
+<!-- Pricing Row with Indian Currency formatting -->
+<div class="mt-4 p-4 rounded-xl bg-surface-container flex items-baseline justify-between shadow-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-medium">Patron Acquisition</span>
+<div class="flex items-baseline gap-2 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-primary font-serif font-semibold" id="price-display">₹18,500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 100ml Extrait</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant/80 mt-0.5">Incl. of all Indian GST, Custom Wooden Coffret &amp; Duties</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide">~ $220 USD</span>
+</div>
+</div>
+</div>
+<!-- Flacon Volume Sizing Selector -->
+<div class="px-5 py-2">
+<div class="flex items-center justify-between mb-2.5">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-semibold">Select Presentation Flacon</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Bespoke Coffret Included</span>
+</div>
+<div class="grid grid-cols-3 gap-2.5">
+<!-- 50ml Option -->
+<button class="flacon-size-card p-3 rounded-xl bg-surface-container-low text-left flex flex-col justify-between transition-all shadow-sm" id="size-50" onclick="selectFlaconSize('50ml', 12800)">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Apothecary</span>
+<span class="font-title-md text-title-md text-primary font-medium mt-0.5">50ml</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-3">₹12,800</span>
+</button>
+<!-- 100ml Option (Selected) -->
+<button class="flacon-size-card p-3 rounded-xl bg-primary-container text-on-primary text-left flex flex-col justify-between relative shadow-md" id="size-100" onclick="selectFlaconSize('100ml', 18500)">
+<span class="absolute -top-2 right-2 px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-[9px] uppercase tracking-wider font-bold">Best Value</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-antique-gold-bright uppercase font-semibold">Collector</span>
+<span class="font-title-md text-title-md text-on-primary font-medium mt-0.5">100ml</span>
+</div>
+<span class="font-body-sm text-body-sm text-antique-gold-bright font-semibold mt-3">₹18,500</span>
+</button>
+<!-- 250ml Decanter -->
+<button class="flacon-size-card p-3 rounded-xl bg-surface-container-low text-left flex flex-col justify-between transition-all shadow-sm" id="size-250" onclick="selectFlaconSize('250ml', 38000)">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Decanter</span>
+<span class="font-title-md text-title-md text-primary font-medium mt-0.5">250ml</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-3">₹38,000</span>
+</button>
+</div>
+</div>
+<!-- Interactive Bespoke Atelier: Flacon Engraving & Wax Seal Customization -->
+<div class="mx-5 my-4 p-5 rounded-2xl bg-surface-container shadow-md">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">The Royal Guild Atelier</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-serif text-primary mt-1">Bespoke Flacon Engraving</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold uppercase">Complimentary</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">
+      Meticulously etched into pure crystal with gilded gold dust filling. Tailored for heirloom collectors.
+    </p>
+<!-- Text Input with Live Sync -->
+<div class="mt-4">
+<div class="flex justify-between items-center mb-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold" for="engrave-input">Your Initials / Name</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="char-count">10 / 12 glyphs</span>
+</div>
+<div class="relative">
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-lowest text-primary font-serif text-title-md uppercase tracking-wider focus:outline-none shadow-sm transition-all" id="engrave-input" maxlength="12" placeholder="e.g. V.R. • 1902" type="text" value="A.S. • 1895"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-secondary text-[20px]">brush</span>
+</div>
+</div>
+<!-- Script Typeface Selector -->
+<div class="mt-4">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold block mb-2">Engraving Script Style</span>
+<div class="grid grid-cols-3 gap-2">
+<button class="p-2.5 rounded-lg bg-primary-container text-antique-gold-bright text-center shadow-sm" id="script-british" onclick="setScript('british')">
+<span class="font-title-lg text-title-lg font-serif italic block">Wanford</span>
+<span class="font-label-sm text-[10px] uppercase font-semibold">British Script</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface text-center shadow-sm" id="script-kannauj" onclick="setScript('kannauj')">
+<span class="font-title-lg text-title-lg font-serif block">राजकीय</span>
+<span class="font-label-sm text-[10px] uppercase font-semibold">Kannauj Flourish</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface text-center shadow-sm" id="script-roman" onclick="setScript('roman')">
+<span class="font-label-lg text-label-lg uppercase tracking-widest block font-bold">ROMAN</span>
+<span class="font-label-sm text-[10px] uppercase font-semibold">Classic Serif</span>
+</button>
+</div>
+</div>
+<!-- Flacon Stopper Selection -->
+<div class="mt-5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold block mb-2">Handcrafted Capping Stopper</span>
+<div class="flex flex-col gap-2">
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer">
+<div class="flex items-center gap-3">
+<input checked="" class="accent-primary w-4 h-4" name="stopper" type="radio" value="gilded"/>
+<div>
+<span class="font-title-md text-title-md text-primary block leading-none">Gilded Sovereign Crown</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">24K micron-plated Imperial heraldry</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">crown</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4" name="stopper" type="radio" value="teak"/>
+<div>
+<span class="font-title-md text-title-md text-primary block leading-none">Aged Kannauj Teakwood</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hand-turned hardwood soaked in amber</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">forest</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest shadow-sm cursor-pointer">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4" name="stopper" type="radio" value="crystal"/>
+<div>
+<span class="font-title-md text-title-md text-primary block leading-none">Smoked Fluted Crystal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Facet-cut English heavy flint glass</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">diamond</span>
+</label>
+</div>
+</div>
+<!-- Crimson Silk Wax Seal Choice -->
+<div class="mt-4 pt-4 bg-surface-container-low p-3 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-damask-rose flex items-center justify-center text-on-error shadow">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-medium">Crimson Silk Wax Seal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kannauj Royal Lotus Stamp</span>
+</div>
+</div>
+<button class="px-3 py-1 bg-surface-container-lowest rounded-lg font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider shadow-sm">Customize</button>
+</div>
+</div>
+<!-- Olfactory Architecture (Top, Heart, Base & Resiliency) -->
+<div class="px-5 py-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">nature</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-semibold">Sensory Deconstruction</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-serif text-primary">The Olfactory Pyramid</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-4">
+      Distilled according to the 1895 British Pharmacopoeia and ancient Indian Deg-Bhapka hydro-distillation.
+    </p>
+<!-- Notes Breakdown Bento -->
+<div class="flex flex-col gap-3">
+<!-- Top Notes -->
+<div class="p-4 rounded-xl bg-surface-container flex flex-col shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold">Top Flight (0 – 30 Minutes)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Luminous • Volatile</span>
+</div>
+<p class="font-headline-sm text-[1.15rem] font-serif text-primary mt-2">Sun-dried Kashmiri Saffron, Calabrian Bergamot, Cardamom Pods</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Imparts an immediate, radiant golden warmth with faint leathery honey tones.</span>
+</div>
+<!-- Heart Notes -->
+<div class="p-4 rounded-xl bg-surface-container flex flex-col shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-damask-rose"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-damask-rose font-bold">Heart Crucible (2 – 8 Hours)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Regal • Carnal</span>
+</div>
+<p class="font-headline-sm text-[1.15rem] font-serif text-primary mt-2">100-Year Kannauj Ruh Gulab, Coorg Wild Honey, Fresh Ground Nutmeg</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Dense, ruby-red petals hand-harvested at dawn in Kannauj; deep velvet floral power.</span>
+</div>
+<!-- Base Notes -->
+<div class="p-4 rounded-xl bg-primary-container text-on-primary flex flex-col shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-antique-gold-bright"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-antique-gold-bright font-bold">Sillage Anchor (8 – 24+ Hours)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-primary-container">Sacred • Indelible</span>
+</div>
+<p class="font-headline-sm text-[1.15rem] font-serif text-on-primary mt-2">Aged Assam Agarwood (Aquilaria), Vintage Mysore Sandalwood, Warm Ambergris</p>
+<span class="font-body-sm text-body-sm text-on-primary-container mt-1">Grounding woody warmth with lingering balsam incense that commands the room without shouting.</span>
+</div>
+</div>
+<!-- Climate Resilience Metric -->
+<div class="mt-3.5 p-3.5 rounded-xl bg-surface-container-high flex items-center gap-3.5 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-inner shrink-0">
+<span class="material-symbols-outlined text-[20px]">air</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Subcontinental Climate Tested</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-lowest text-on-surface font-label-sm text-[9px] font-bold">Up to 42°C</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pure botanical maceration; zero synthetic evaporation spikes in humid air.</span>
+</div>
+</div>
+</div>
+<!-- Sensory Flacon Discovery Guarantee Banner -->
+<div class="mx-5 my-2 p-5 rounded-2xl bg-surface-container-low shadow-sm flex flex-col">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">auto_awesome</span>
+<h4 class="font-title-md text-title-md text-primary font-semibold">The 5ml Discovery Flacon Guarantee</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 leading-relaxed">
+      Each full flacon arrives paired with an identical 5ml sealed sample vial. Test the elixir on your pulse points for 7 days. If not completely enthralled, return the unopened 100ml flacon for a complimentary doorstep courier pickup and 100% full refund.
+    </p>
+<div class="mt-3 flex items-center gap-4 text-secondary font-label-sm text-label-sm uppercase font-semibold">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">local_shipping</span> Complimentary BlueDart Express</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">history</span> 14-Day Returns</span>
+</div>
+</div>
+<!-- Regional Luxury Trust Badges & Indian Rails -->
+<div class="mx-5 my-4 p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Privileged Indian Payment Rails</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">lock</span> 256-Bit Royal Escrow
+      </span>
+</div>
+<div class="flex items-center justify-between gap-2 pt-1 text-on-surface font-label-md text-label-md font-bold">
+<div class="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-[16px] text-secondary">payments</span>
+<span>UPI / GPay / PhonePe</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-surface-container-low">RuPay Platinum</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-surface-container-low">NetBanking</div>
+</div>
+</div>
+<!-- Fixed Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-4 py-3 flex items-center gap-3">
+<!-- Quick Vault / Wishlist -->
+<button class="w-12 h-12 rounded-xl bg-surface-container text-damask-rose flex items-center justify-center shrink-0 active:scale-95 transition-transform shadow-sm" id="sticky-vault-btn" onclick="toggleVaultFromBottom()">
+<span class="material-symbols-outlined text-[24px]" id="sticky-vault-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<!-- Add to Sac / Cart -->
+<button class="flex-1 h-12 px-4 rounded-xl bg-primary text-antique-gold-bright flex items-center justify-between active:scale-[0.98] transition-all shadow-md" id="add-to-cart-btn" onclick="addToHamper()">
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-[10px] text-antique-gold-bright/80 uppercase tracking-widest font-semibold">Apothecary Sac</span>
+<span class="font-title-md text-title-md text-antique-gold-bright font-serif leading-none font-semibold">Add to Hamper</span>
+</div>
+<span class="font-title-md text-title-md text-antique-gold-bright font-serif" id="bottom-price">₹18,500</span>
+</button>
+<!-- 1-Click Instant UPI Checkout -->
+<button class="h-12 px-4 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md font-bold uppercase tracking-wider shrink-0 active:scale-95 transition-transform shadow-sm" onclick="instantUPI()">
+      1-Click UPI
+    </button>
+</div>
+</div>
+<script>
+  let selectedSize = '100ml';
+  let currentPrice = 18500;
+  let isSaved = true;
+
+  function selectFlaconSize(size, price) {
+    selectedSize = size;
+    currentPrice = price;
+
+    // Reset button appearances
+    ['50', '100', '250'].forEach(s => {
+      const el = document.getElementById('size-' + s);
+      if (el) {
+        el.className = 'flacon-size-card p-3 rounded-xl bg-surface-container-low text-left flex flex-col justify-between transition-all shadow-sm';
+        const labels = el.querySelectorAll('span');
+        if (labels[0]) labels[0].className = 'font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold';
+        if (labels[1]) labels[1].className = 'font-title-md text-title-md text-primary font-medium mt-0.5';
+        if (labels[2]) labels[2].className = 'font-body-sm text-body-sm text-on-surface-variant font-medium mt-3';
+      }
+    });
+
+    const activeEl = document.getElementById('size-' + size.replace('ml', ''));
+    if (activeEl) {
+      activeEl.className = 'flacon-size-card p-3 rounded-xl bg-primary-container text-on-primary text-left flex flex-col justify-between relative shadow-md';
+      const labels = activeEl.querySelectorAll('span');
+      if (labels[0]) labels[0].className = 'font-label-sm text-label-sm text-antique-gold-bright uppercase font-semibold';
+      if (labels[1]) labels[1].className = 'font-title-md text-title-md text-on-primary font-medium mt-0.5';
+      if (labels[2]) labels[2].className = 'font-body-sm text-body-sm text-antique-gold-bright font-semibold mt-3';
+    }
+
+    // Update displays
+    const priceStr = '₹' + price.toLocaleString('en-IN');
+    const priceDisplay = document.getElementById('price-display');
+    const bottomPrice = document.getElementById('bottom-price');
+    if (priceDisplay) priceDisplay.innerText = priceStr;
+    if (bottomPrice) bottomPrice.innerText = priceStr;
+  }
+
+  // Interactive Live Calligraphy Synchronizer
+  const engraveInput = document.getElementById('engrave-input');
+  const overlayMonogram = document.getElementById('overlay-monogram');
+  const charCount = document.getElementById('char-count');
+
+  if (engraveInput && overlayMonogram) {
+    engraveInput.addEventListener('input', (e) => {
+      const val = e.target.value.trim() || 'A.S. • 1895';
+      overlayMonogram.innerText = val;
+      if (charCount) {
+        charCount.innerText = e.target.value.length + ' / 12 glyphs';
+      }
+    });
+  }
+
+  function setScript(type) {
+    const btnB = document.getElementById('script-british');
+    const btnK = document.getElementById('script-kannauj');
+    const btnR = document.getElementById('script-roman');
+    
+    [btnB, btnK, btnR].forEach(b => {
+      if (b) b.className = 'p-2.5 rounded-lg bg-surface-container-lowest text-on-surface text-center shadow-sm';
+    });
+
+    const active = document.getElementById('script-' + type);
+    if (active) active.className = 'p-2.5 rounded-lg bg-primary-container text-antique-gold-bright text-center shadow-sm';
+
+    if (overlayMonogram) {
+      if (type === 'british') {
+        overlayMonogram.className = 'font-title-lg text-antique-gold-bright italic font-normal tracking-normal';
+      } else if (type === 'kannauj') {
+        overlayMonogram.className = 'font-title-lg text-antique-gold-bright font-normal tracking-wide';
+      } else {
+        overlayMonogram.className = 'font-label-md text-antique-gold-bright font-bold uppercase tracking-widest';
+      }
+    }
+  }
+
+  // Patron Vault Wishlist Toggle
+  function toggleVault() {
+    isSaved = !isSaved;
+    const vIcon = document.getElementById('vault-icon');
+    const sIcon = document.getElementById('sticky-vault-icon');
+    const toast = document.getElementById('vault-toast');
+
+    const fillVal = isSaved ? "'FILL' 1" : "'FILL' 0";
+    if (vIcon) vIcon.style.fontVariationSettings = fillVal;
+    if (sIcon) sIcon.style.fontVariationSettings = fillVal;
+
+    if (toast) {
+      toast.style.opacity = isSaved ? '1' : '0.2';
+    }
+  }
+
+  const vBtn = document.getElementById('vault-toggle-btn');
+  if (vBtn) vBtn.addEventListener('click', toggleVault);
+
+  function toggleVaultFromBottom() {
+    toggleVault();
+  }
+
+  function addToHamper() {
+    const btn = document.getElementById('add-to-cart-btn');
+    if (btn) {
+      const original = btn.innerHTML;
+      btn.innerHTML = '<span class="font-title-md text-antique-gold-bright w-full text-center py-1">Adding to Imperial Hamper...</span>';
+      setTimeout(() => {
+        btn.innerHTML = '<span class="font-title-md text-antique-gold-bright w-full text-center py-1 flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[18px]">done</span> Reserved in Hamper</span>';
+        setTimeout(() => { btn.innerHTML = original; }, 1800);
+      }, 700);
+    }
+  }
+
+  function instantUPI() {
+    alert('Initiating UPI Intent Flow for ₹' + currentPrice.toLocaleString('en-IN') + ' (Google Pay / PhonePe / Paytm)');
+  }
+</script></main></body></html>
